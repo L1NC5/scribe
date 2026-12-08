@@ -17,12 +17,12 @@ in {
     };
 
     autocomplete.blink-cmp.mappings = {
-      close = "<ESC>";
       complete = "<C-space>";
       confirm = "<CR>";
       next = "<C-n>";
       previous = "<C-p>";
     };
+
     keymaps = [
       {
         key = mkBinding "f";

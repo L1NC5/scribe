@@ -18,7 +18,11 @@
         };
         window.show_documentation = true;
       };
-      sources.default = lib.mkForce ["lsp" "path" "emoji"];
+      sources.default = lib.mkForce [
+        "lsp"
+        "path"
+        "emoji"
+      ];
     };
     sourcePlugins.emoji.enable = true;
   };

@@ -8,7 +8,7 @@ in {
         key = mkBinding "t";
         mode = ["n"];
         desc = "Toggle File Tree";
-        action = ":lua MiniFiles.open()<CR>";
+        action = ":lua MiniFiles.open(vim.api.nvim_buf_get_name(0), false) <CR>";
       }
       {
         key = mkBinding "o";
