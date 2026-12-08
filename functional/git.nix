@@ -1,10 +1,9 @@
 {
   vim = {
-    git.git-conflict.enable = true;
+    git = {
+      gitsigns.enable = true;
+    };
     mini = {
-      git = {
-        enable = true;
-      };
       diff = {
         enable = true;
       };
