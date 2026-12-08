@@ -1,7 +1,9 @@
 {
   imports = [
+    ./arrow.nix
     ./autocomplete.nix
     ./clipboard.nix
+    ./flash.nix
     ./git.nix
     ./search.nix
     ./tabs.nix
