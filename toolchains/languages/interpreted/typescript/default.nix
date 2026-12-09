@@ -2,32 +2,27 @@
   imports = [
     ./angular.nix
     ./tsx.nix
+    ./vue.nix
   ];
-  vim.languages = {
-    typescript = {
-      enable = true;
-      treesitter.enable = true;
-      format = {
+  vim = {
+    languages = {
+      typescript = {
         enable = true;
-        type = [
-          "biome"
-          "biome-check"
-          "biome-organize-imports"
-        ];
+        treesitter.enable = true;
+        format.enable = false;
+        lsp = {
+          enable = true;
+          servers = [
+            "typescript-language-server"
+            # "typescript-go" NOTE: still got some bugs
+          ];
+        };
       };
-      lsp = {
-        enable = true;
-        servers = [
-          "typescript-language-server"
-          # "typescript-go" NOTE: still got some bugs
-        ];
-      };
-      extraDiagnostics = {
-        enable = true;
-        types = [
-          "biomejs"
-        ];
-      };
+    };
+
+    formatter.conform-nvim.setupOpts.formatters_by_ft = {
+      javascript = ["lsp" "prettier"];
+      typescript = ["lsp" "prettier"];
     };
   };
 }

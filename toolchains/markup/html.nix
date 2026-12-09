@@ -19,5 +19,8 @@
       };
     };
     treesitter.autotagHtml = true;
+    formatter.conform-nvim.setupOpts.formatters_by_ft = {
+      html = ["prettier"];
+    };
   };
 }

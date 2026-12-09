@@ -1,27 +1,15 @@
 {
-  vim.languages.tsx = {
-    enable = true;
-    treesitter.enable = true;
-    format = {
+  vim = {
+    languages.tsx = {
       enable = true;
-      type = [
-        "biome"
-        "biome-check"
-        "biome-organize-imports"
-      ];
+      treesitter.enable = true;
+      format.enable = false;
+      lsp.enable = true;
     };
-    lsp = {
-      enable = true;
-      servers = [
-        "typescript-language-server"
-        "emmet-ls"
-      ];
-    };
-    extraDiagnostics = {
-      enable = true;
-      types = [
-        "biomejs"
-      ];
+
+    formatter.conform-nvim.setupOpts.formatters_by_ft = {
+      javascriptreact = ["lsp" "prettier"];
+      typescriptreact = ["lsp" "prettier"];
     };
   };
 }
