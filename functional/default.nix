@@ -4,6 +4,7 @@
     ./autocomplete.nix
     ./clipboard.nix
     ./flash.nix
+    ./folding.nix
     ./git.nix
     ./search.nix
     ./tabs.nix
