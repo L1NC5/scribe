@@ -3,6 +3,8 @@
     origami = {
       package = nvim-origami;
       setup = ''
+        vim.opt.foldlevel = 99
+        vim.opt.foldlevelstart = 99
         require("origami").setup {
         	useLspFoldsWithTreesitterFallback = {
         		enabled = true,
