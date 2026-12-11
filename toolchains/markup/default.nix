@@ -4,5 +4,6 @@
     ./html.nix
     ./markdown.nix
     ./scss.nix
+    ./tailwind.nix
   ];
 }
