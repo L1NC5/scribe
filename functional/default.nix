@@ -15,5 +15,6 @@
     comment.enable = true;
     move.enable = true;
     pairs.enable = true;
+    surround.enable = true;
   };
 }
