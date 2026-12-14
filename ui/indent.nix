@@ -1,15 +1,10 @@
-{lib, ...}: let
-  inherit (lib.generators) mkLuaInline;
-in {
-  vim.mini.indentscope = {
+{
+  vim.utility.snacks-nvim = {
     enable = true;
     setupOpts = {
-      symbol = "│";
-      draw = {
-        delay = 0;
-        animation = mkLuaInline ''
-          require('mini.indentscope').gen_animation.none()
-        '';
+      indent = {
+        enabled = true;
+        animate.enabled = true;
       };
     };
   };

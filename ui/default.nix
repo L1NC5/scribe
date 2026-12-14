@@ -1,11 +1,11 @@
 {
   imports = [
-    ./animations.nix
     ./icons.nix
     ./indent.nix
     ./keylist.nix
     ./notifications.nix
     ./popups.nix
+    ./snacks.nix
     ./statusline.nix
     ./theme.nix
   ];
