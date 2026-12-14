@@ -22,9 +22,5 @@
         "mago_analyze"
       ];
     };
-    dap = {
-      enable = true;
-      debugger = ["xdebug"];
-    };
   };
 }
