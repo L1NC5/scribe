@@ -20,7 +20,7 @@ in {
         key = mkBinding "d";
         mode = ["n"];
         desc = "Go to Code Definition";
-        action = ":lua vim.lsp.buf.hover()<CR>";
+        action = ":FzfLua lsp_definitions<CR>";
       }
       {
         key = mkBinding "D";
