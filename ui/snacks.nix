@@ -10,6 +10,10 @@
           easing = "outQuad";
           fps = 144;
         };
+        lazygit = {
+          enabled = true;
+          configure = true;
+        };
         indent = {
           enabled = true;
           animate.enabled = true;
