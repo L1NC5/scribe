@@ -3,11 +3,11 @@
     enable = true;
     setupOpts = {
       animate = {
-        fps = 144;
+        duration = 40;
         easing = "outQuad";
+        fps = 144;
       };
       scroll.enabled = true;
-      dim.enabled = true;
     };
   };
 }

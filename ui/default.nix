@@ -12,6 +12,8 @@
 
   vim = {
     lineNumberMode = "relNumber";
+    options.fillchars = "eob: ";
+
     diagnostics = {
       enable = true;
       config.virtual_text = true;
