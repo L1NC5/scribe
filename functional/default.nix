@@ -5,6 +5,7 @@
     ./clipboard.nix
     ./flash.nix
     ./folding.nix
+    ./formatter.nix
     ./git.nix
     ./search.nix
     ./tabs.nix
@@ -15,6 +16,5 @@
     comment.enable = true;
     move.enable = true;
     pairs.enable = true;
-    surround.enable = true;
   };
 }

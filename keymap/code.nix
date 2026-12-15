@@ -11,11 +11,6 @@ in {
         comment_visual = "gc";
         textobject = "gc";
       };
-      surround.setupOpts.mappings = {
-        add = mkBinding "za";
-        delete = mkBinding "zd";
-        replace = mkBinding "zr";
-      };
     };
 
     autocomplete.blink-cmp.mappings = {
