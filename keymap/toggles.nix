@@ -24,6 +24,7 @@ in {
             else
               Snacks.dim.enable()
             end
+            vim.notify("Dim " .. (Snacks.dim.enabled and "enabled" or "disabled"), vim.log.levels.INFO)
           end
         '';
       }

@@ -38,7 +38,7 @@ in {
         key = mkBinding "s";
         mode = ["n"];
         desc = "Show Code Symbols";
-        action = ":lua require('fzf-lua').lsp_live_workspace_symbols()<CR>";
+        action = ":FzfLua lsp_live_workspace_symbols<CR>";
       }
     ];
   };
