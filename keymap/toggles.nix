@@ -4,13 +4,6 @@ in {
   vim = {
     binds.whichKey.register."<leader>t" = "Toggles";
 
-    autocomplete.blink-cmp.mappings = {
-      complete = "<C-space>";
-      confirm = "<CR>";
-      next = "<C-n>";
-      previous = "<C-p>";
-    };
-
     keymaps = [
       {
         key = mkBinding "d";
