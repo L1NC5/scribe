@@ -2,6 +2,9 @@
   vim = {
     binds.whichKey = {
       enable = true;
+      setupOpts = {
+        preset = "helix";
+      };
       register = {
         # see /keymap for full list.
 
