@@ -1,5 +1,5 @@
-{lib, ...}: let
-  inherit (lib.generators) mkLuaInline;
+_: let
+  mkBinding = key: "<leader>c${key}";
 in {
   vim = {
     options = {
@@ -7,10 +7,16 @@ in {
       shiftwidth = 2;
       wrap = false;
       expandtab = true;
-      list = true;
-      listchars = mkLuaInline ''
-        { tab = "··" }
-      '';
+      list = false;
     };
+    utility.guess-indent-nvim.enable = true;
+    keymaps = [
+      {
+        key = mkBinding "i";
+        mode = ["n"];
+        desc = "Guess Indentation";
+        action = ":GuessIndent<CR>";
+      }
+    ];
   };
 }
