@@ -4,6 +4,11 @@
       enable = true;
       setupOpts = {
         preset = "helix";
+        win = {
+          border = "solid";
+          col = -1;
+          no_overlap = true;
+        };
       };
       register = {
         # see /keymap for full list.
