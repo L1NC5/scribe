@@ -8,5 +8,10 @@
   ];
   vim = {
     globals.mapleader = " ";
+    binds.whichKey.register = {
+      "<leader>a" = "Assistant";
+      "<leader>f" = "File";
+      "<leader>g" = "Git";
+    };
   };
 }

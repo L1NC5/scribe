@@ -34,12 +34,6 @@ in {
         desc = "Fuzzy in Files";
         action = ":FzfLua live_grep<CR>";
       }
-      {
-        key = mkBinding "s";
-        mode = ["n"];
-        desc = "Show Code Symbols";
-        action = ":FzfLua lsp_live_workspace_symbols<CR>";
-      }
     ];
   };
 }

@@ -3,11 +3,13 @@
     ai.enable = true;
     comment = {
       enable = true;
-      mappings = {
-        comment = "gc";
-        comment_line = "gC";
-        comment_visual = "gc";
-        textobject = "gc";
+      setupOpts = {
+        mappings = {
+          comment = "gc";
+          comment_line = "gC";
+          comment_visual = "gc";
+          textobject = "gc";
+        };
       };
     };
     diff.enable = true;

@@ -8,8 +8,10 @@ in {
       codecompanion-nvim = {
         enable = true;
         setupOpts = {
-          action_palette = {
-            provider = "fzf_lua";
+          display = {
+            action_palette = {
+              provider = "default";
+            };
           };
         };
       };
