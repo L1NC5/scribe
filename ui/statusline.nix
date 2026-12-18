@@ -6,13 +6,26 @@ in {
       enable = true;
       setupOpts = {
         sections = {
-          lualine_a = ["mode"];
+          lualine_a = [
+            "mode"
+            (
+              mkLuaInline ''
+                {
+                  function()
+                    local reg = vim.fn.reg_recording()
+                    return reg ~= "" and ("● @" .. reg) or ""
+                  end,
+                  color = { fg = "#ff5f5f", gui = "bold" },
+                }
+              ''
+            )
+          ];
           lualine_b = [
             (
               mkLuaInline ''
                 {
-                	"filetype",
-                	icon_only = true,
+                  "filetype",
+                  icon_only = true,
                 }
               ''
             )
@@ -26,5 +39,25 @@ in {
       };
       integrations.breadcrumbs.vanilla.enable = true;
     };
+
+    augroups = [
+      {
+        name = "MacroLualineRedraw";
+        clear = true;
+      }
+    ];
+    autocmds = [
+      {
+        event = ["RecordingEnter" "RecordingLeave"];
+        group = "MacroLualineRedraw";
+        callback = mkLuaInline ''
+          function()
+            vim.schedule(function()
+              pcall(require("lualine").refresh)
+            end)
+          end
+        '';
+      }
+    ];
   };
 }
