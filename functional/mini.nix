@@ -25,4 +25,13 @@
     move.enable = true;
     pairs.enable = true;
   };
+
+  vim.keymaps = [
+    {
+      key = "<leader>ft";
+      mode = ["n"];
+      desc = "Toggle File Tree";
+      action = ":lua MiniFiles.open(vim.api.nvim_buf_get_name(0), false) <CR>";
+    }
+  ];
 }
