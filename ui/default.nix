@@ -1,5 +1,6 @@
 {
   imports = [
+    ./cmdline.nix
     ./icons.nix
     ./indent.nix
     ./keylist.nix
