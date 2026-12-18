@@ -9,7 +9,7 @@ in {
         enable = true;
         setupOpts = {
           action_palette = {
-            provider = "mini_pick";
+            provider = "fzf_lua";
           };
         };
       };

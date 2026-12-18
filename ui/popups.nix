@@ -1,6 +1,5 @@
 {
   vim = {
-    mini.pick.enable = true;
     ui = {
       noice = {
         enable = true;
