@@ -1,10 +1,15 @@
 {pkgs, ...}: {
-  vim.extraPlugins = {
-    vague-nvim = {
-      package = pkgs.vimPlugins.vague-nvim;
+  vim.extraPlugins = with pkgs.vimPlugins; {
+    lush = {
+      package = lush-nvim;
+    };
+
+    zenbones = {
+      package = zenbones-nvim;
+      after = ["lush"];
       setup = ''
-        require("vague").setup({})
-        vim.cmd('colorscheme vague')
+        vim.g.zenbones_darken_comments = 45
+        vim.cmd.colorscheme("zenbones")
       '';
     };
   };
