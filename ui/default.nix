@@ -3,6 +3,7 @@
     ./cmdline.nix
     ./icons.nix
     ./indent.nix
+    ./inline-diagnostic.nix
     ./keylist.nix
     ./notifications.nix
     ./popups.nix
@@ -14,10 +15,5 @@
   vim = {
     lineNumberMode = "relNumber";
     options.fillchars = "eob: ";
-
-    diagnostics = {
-      enable = true;
-      config.virtual_text = true;
-    };
   };
 }
