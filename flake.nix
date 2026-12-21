@@ -17,6 +17,7 @@
           value = f {
             pkgs = import nixpkgs {
               inherit system;
+              config.allowUnfree = true;
             };
             inherit (nixpkgs) lib;
             inherit system;

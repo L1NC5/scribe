@@ -6,7 +6,6 @@
     ./inline-diagnostic.nix
     ./keylist.nix
     ./notifications.nix
-    ./popups.nix
     ./snacks.nix
     ./statusline.nix
     ./theme.nix
